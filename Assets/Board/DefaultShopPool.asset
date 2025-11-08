@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c5eee8d28d1cf048ba59552f02117bf, type: 3}
+  m_Name: DefaultShopPool
+  m_EditorClassIdentifier: Assembly-CSharp::ShopPoolData
+  unitPools:
+  - legionLevel: 1
+    unitsInPool:
+    - {fileID: 11400000, guid: f7b39ac3547f3024fa80ad6b8f7af2a5, type: 2}
+    - {fileID: 11400000, guid: 4d6c238c42b27154dba2ea00e4ee9c5a, type: 2}
+  - legionLevel: 2
+    unitsInPool:
+    - {fileID: 11400000, guid: 90d635495c50d1945a97061f32077bb7, type: 2}
